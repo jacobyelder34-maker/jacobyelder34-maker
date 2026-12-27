@@ -12,10 +12,24 @@ What I work on:
 
 Background: J.D., University of Montana Alexander Blewett III School of Law, 2022. U.S. Marine Corps veteran. Former University of Montana Grizzlies football player.
 
-Founder hub: https://jaiasphere.pages.dev/jacob-elder
-JaiaSphere LLC: https://jaiasphere.pages.dev/
-SteadCivic: https://steadcivic.com
-Contact: jaiasphere.llc@gmail.com
+## Writing
+
+Essays on accessible, mobile-ready websites for cities, libraries, and nonprofits, and on practical AI tools for Montana teams:
+
+- [Montana Tech and Civic Web on Substack](https://montanatechandcivicweb.substack.com)
+
+## Links
+
+- Official site: [jacobelder.org](https://jacobelder.org/)
+- Founder profile: [jaiasphere.pages.dev/jacob-elder](https://jaiasphere.pages.dev/jacob-elder)
+- JaiaSphere LLC: [jaiasphere.pages.dev](https://jaiasphere.pages.dev/)
+- SteadCivic: [steadcivic.com](https://steadcivic.com/)
+- Contact: jaiasphere.llc@gmail.com
+
+
+
+
+
 
 
 
